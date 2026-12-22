@@ -1,0 +1,4 @@
+ip,risk_level,abuse_score,total_reports,country,isp,usage_type
+8.8.8.8,LOW,0,268,US,Google LLC,Content Delivery Network
+9.9.9.9,LOW,0,138,US,Quad9,Data Center/Web Hosting/Transit
+118.25.6.39,LOW,0,0,CN,"Tencent Cloud Computing (Beijing) Co., Ltd",Data Center/Web Hosting/Transit

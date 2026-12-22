@@ -18,3 +18,6 @@ I am transitioning my 2+ years of experience in **OSINT, digital investigations,
 
 ## Connect With Me
 * **LinkedIn:** [linkedin.com](https://linkedin.com)
+
+### 2. [Phishing & Domain Threat Report](./threat-intelligence/phishing-investigation.md)
+* **Focus:** Passive OSINT triage of active phishing infrastructure using urlscan.io, VirusTotal, and WHOIS.
